@@ -35,7 +35,7 @@ a.stu{margin-bottom:8px;border-top-color:#d4881a;background:linear-gradient(135d
 .val{direction:ltr;unicode-bidi:isolate;font-size:1.05em;margin-top:4px;display:block;color:var(--ink)}
 footer{background:linear-gradient(180deg,#0e2f27,#08201a);color:#fff;border-top:4px solid #c9a03a;display:flex;justify-content:center;align-items:center;gap:clamp(4px,1.2vw,14px);flex-wrap:nowrap;padding:12px 6px;font-size:clamp(9.5px,2.5vw,17px);white-space:nowrap;overflow:hidden;font-weight:800}
 footer span{padding:6px clamp(6px,1.4vw,16px);border-radius:999px;background:#fbf6e6;color:#0b3d2e;border:2px solid #c9a03a;box-shadow:0 1px 4px #0006;font-weight:900}
-.f1{background:#c9a03a!important;color:#1d1500!important}.f2,.f3{background:#fbf6e6}
+.f1{background:#c9a03a!important;color:#1d1500!important;border-color:#8a6a14!important}.f2{background:#1f9d55!important;color:#fff!important;border-color:#0b5a43!important}.f3{background:#1d6fb8!important;color:#fff!important;border-color:#0d4a85!important}
 </style></head><body>
 <div class="top"><div class="brand" onclick="location.hash=''"><span>منصة الأستاذ</span><span>محمد عبدالقادر البحيري</span></div><div class="crumb" id="crumb"></div><img src="7-logo.png" alt="أبو أنس البحيري" class="lg"></div>
 <div id="hero" class="hero"><h1><span class="l1" id="t1"></span><span class="l2" id="t2"></span></h1><p id="tag"></p>
@@ -52,6 +52,7 @@ const ph=SITE.contacts.find(c=>c.type=="phone"),em=SITE.contacts.find(c=>c.type=
 foot.innerHTML=`<span class="f1">${SITE.footerName}</span><span class="f2"><bdi dir="ltr">${ph.value}</bdi></span><span class="f3">${em.value}</span>`;
 const cnt=s=>sections.reduce((a,x)=>a+(s.items[x.k]||[]).length,0);
 const link=u=>u;
+const nf=n=>n==1?'ملف واحد':n==2?'ملفان':n<=10?n+' ملفات':n+' ملفا';
 const item=(x,c)=>`<a class="item" style="--c:${c}" href="${link(x.u)}" target="_blank" rel="noopener"><span class="t">${x.t}</span><span class="tag">${x.ty}</span><span class="go2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span></a>`;
 const gcard=g=>`<a class="card" style="--c:${g.c}" href="#${g.id}"><div class="ic">${ic("cap",46,g.c)}</div><b>${g.n}</b><small>${g.subjects.length?g.subjects.map(s=>s.n).join(" - "):"ستضاف قريبا"}</small></a>`;
 const acard=(a,t="")=>`<a class="card" style="--c:${a.c}" href="${a.u}" target="_blank" rel="noopener"><div class="ic">${ic(a.i,46,a.c)}</div><b>${a.t}</b><small>${a.d}</small></a>`;
@@ -67,7 +68,7 @@ function home(){hero.style.display="";crumb.textContent="";
 function students(){hero.style.display="none";crumb.textContent="الرئيسية ‹ ركن الطلاب";crumb.onclick=()=>location.hash="";
  app.innerHTML=`<h2 style="--hc:#d4881a">ركن الطلاب: ألعاب وتطبيقات</h2><div class="grid">${games.map(a=>acard(a)).join("")}</div><div class="empty" style="margin-top:18px">ألعاب جديدة تضاف هنا قريبا بإذن الله.</div>`}
 function grade(id){const g=grades.find(x=>x.id==id);if(!g)return home();hero.style.display="none";crumb.textContent="الرئيسية ‹ "+g.n;crumb.onclick=()=>location.hash="";
- app.innerHTML=`<h2 style="--hc:${g.c}">${g.n}</h2>${g.subjects.length?"":'<div class="empty">ستضاف مواد هذا الصف قريبا بإذن الله.</div>'}<div class="grid">${g.subjects.map((s,i)=>`<a class="card" style="--c:${g.c}" href="#${id}/${i}"><div class="ic">${ic(s.i,46,g.c)}</div><b>${s.n}</b><small>${cnt(s)} ملفا</small></a>`).join("")}</div>`}
+ app.innerHTML=`<h2 style="--hc:${g.c}">${g.n}</h2>${g.subjects.length?"":'<div class="empty">ستضاف مواد هذا الصف قريبا بإذن الله.</div>'}<div class="grid">${g.subjects.map((s,i)=>`<a class="card" style="--c:${g.c}" href="#${id}/${i}"><div class="ic">${ic(s.i,46,g.c)}</div><b>${s.n}</b><small>${nf(cnt(s))}</small></a>`).join("")}</div>`}
 function subj(id,i,k){const g=grades.find(x=>x.id==id),s=g&&g.subjects[i];if(!s)return home();hero.style.display="none";
  k=k||(sections.find(x=>(s.items[x.k]||[]).length)||{}).k||"books";crumb.textContent=g.n+" ‹ "+s.n;crumb.onclick=()=>location.hash=id;
  const list=s.items[k]||[];const cur=sections.find(x=>x.k==k);
