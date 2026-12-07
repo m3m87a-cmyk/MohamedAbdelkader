@@ -1,5 +1,7 @@
 /* إعدادات المنصة: عدّل هنا الاسم وأرقام التواصل والبريد، ثم احفظ الملف */
 window.SITE={
+ sb:{url:"https://gdxitetqafimgzalzymh.supabase.co",key:"sb_publishable_XX1Hynt9MgA6jUqO5F_BVg_GXSMyA0Q"},
+ minPass:8,
  title1:"منصة الأستاذ",
  title2:"محمد عبدالقادر البحيري",
  tagline:"كل أعمالي التعليمية في رابط واحد: كتب تفاعلية، أوراق عمل، فيديوهات، شروحات وألعاب",
