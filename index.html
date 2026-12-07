@@ -153,7 +153,7 @@ function route(r){const p=r.split("/");q.value="";
  const h=document.querySelector("#app h2");document.title=(r&&h?h.textContent+" | ":"")+SITE.title1+" "+SITE.title2}
 function go(r,push){route(r);history[push?"pushState":"replaceState"]({r},"",R(r));if(push)scrollTo(0,0)}
 document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[data-r],a[data-f]");if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
- e.preventDefault();if(a.dataset.f){window.open(a.dataset.f,"_blank","noopener")}else go(a.dataset.r,true)});
+ e.preventDefault();if(a.dataset.f){window.open(new URL(a.dataset.f,ROOT).href,"_blank","noopener")}else go(a.dataset.r,true)});
 addEventListener("popstate",e=>route(e.state?e.state.r:""));
 (function(){const u=new URLSearchParams(location.search).get("r");go(u!==null?u:location.hash.slice(1),false)})();
 let hidT;addEventListener("scroll",()=>{const t=document.querySelector(".top");if(scrollY<=10){clearTimeout(hidT);t.classList.remove("hid");return}t.classList.add("hid");clearTimeout(hidT);hidT=setTimeout(()=>t.classList.remove("hid"),400)},{passive:true});
