@@ -57,10 +57,13 @@ grades:[
 games:[
  {t:"رحلة الحروف",d:"لعبة لغتي - الصف الأول",u:B("10-lughati-grade1-letters-game.html"),i:"game",c:"#d4881a"},
  {t:"لغتي الصغيرة",d:"ألعاب القراءة والإملاء للصغار",u:P("app-lughati-saghira.html"),i:"abc",c:"#0e7c66"},
- {t:"مصحف المدينة التفاعلي",d:"للتلاوة والحفظ",u:MUSHAF,i:"quran",c:"#1d5fa8"}],
+ {t:"مصحف المدينة التفاعلي",d:"للتلاوة والحفظ",u:MUSHAF,i:"quran",c:"#1d5fa8",r:"app/mushaf"}],
 apps:[
- {t:"مصحف المدينة التفاعلي",d:"المصحف بتلاوة وتفسير وفواصل",u:MUSHAF,i:"quran",c:"#1d5fa8"},
- {t:"حصصي",d:"تطبيق إدارة الدروس الخصوصية",u:"https://hisasi.web.app",i:"cal",c:"#c2570c"}
+ {t:"مصحف المدينة التفاعلي",d:"المصحف بتلاوة وتفسير وفواصل",u:MUSHAF,i:"quran",c:"#1d5fa8",r:"app/mushaf"},
+ {t:"حصصي",d:"تطبيق إدارة الدروس الخصوصية",u:"https://hisasi.web.app",i:"cal",c:"#c2570c",r:"app/hisasi"}
 ],
+appPages:{
+ mushaf:{t:"مصحف المدينة التفاعلي",btn:"تطبيق مصحف المدينة",c:"#1d5fa8",desc:"المصحف بتلاوة وتفسير وفواصل، مجاني لوجه الله. شاهد الفيديو الذي يشرح التطبيق ثم افتحه.",vid:"WLI0nhypTUE",yt:"https://youtube.com/shorts/WLI0nhypTUE",url:MUSHAF,live:{u:"https://m3m87a-cmyk.github.io/mushaf/sw.js",re:"mushaf-madinah-(v\\d+)"}},
+ hisasi:{t:"حصصي",btn:"تطبيق حصصي",c:"#c2570c",desc:"تطبيق لإدارة الدروس الخصوصية: متابعة الطلاب والحصص والمستحقات في مكان واحد. شاهد الفيديو الذي يشرح مميزاته ثم افتح التطبيق.",vid:"LPKx1BqdHmk",yt:"https://youtube.com/shorts/LPKx1BqdHmk",url:"https://hisasi.web.app"}},
 extra:[]
 };
