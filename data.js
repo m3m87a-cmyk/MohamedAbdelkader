@@ -35,7 +35,7 @@ grades:[
    games:[GAME_LS]}},
   {n:"الرياضيات",i:"math",items:{
    books:[{t:"كتاب الرياضيات التفاعلي - الفترة الثانية",u:B("1-math-grade2-term2.html"),ty:"كتاب تفاعلي"},{t:"كتاب الرياضيات التفاعلي - الفصل الأول (كامل)",u:"https://m3m87a-cmyk.github.io/books/1-math-grade2-term1-full.html",ty:"كتاب تفاعلي"}],
-   sheets:[{t:"تدريبات الرياضيات - الفترة الثانية",u:P("g2-math-training-p2.pdf"),ty:"PDF"},{t:"الطرح بإعادة التجميع صـ (142 : 143) صف 2 ف 1 ط 2026",u:P("g2-math-tarh-tajmi3.pdf"),ty:"PDF"}],
+   sheets:[{t:"تدريبات الرياضيات - الفترة الثانية",u:P("g2-math-training-p2.pdf"),ty:"PDF"},{t:"الطرح بإعادة التجميع صـ (142 : 143) صف 2 ف 1 ط 2026",u:P("g2-math-tarh-tajmi3.pdf"),ty:"PDF"},{t:"ورقة عمل طرح عددين كل منهما مكون من رقمين",u:"files/1-%D9%88%D8%B1%D9%82%D8%A9%20%D8%B9%D9%85%D9%84%20%D8%B7%D8%B1%D8%AD%20%D8%B9%D8%AF%D8%AF%D9%8A%D9%86%20%D9%83%D9%84%20%D9%85%D9%86%D9%87%D9%85%D8%A7%20%D9%85%D9%83%D9%88%D9%86%20%D9%85%D9%86%20%D8%B1%D9%82%D9%85%D9%8A%D9%86.pdf",ty:"PDF",tm:1}],
    videos:[{t:"فيديو - الطرح بإعادة التجميع رياضيات ثاني",u:"player.html?y=Gt9_xRlApvc&v=1",yt:"https://youtu.be/Gt9_xRlApvc",ty:"فيديو",tm:1},{t:"فيديو مراجعة الرياضيات - الفترة الثانية",u:V("1xO9G5tMvjlFqigQbq3y786hQ_yDLzUqr"),ty:"فيديو"}],
    explain:[],inter:[{t:"درس تفاعلي - الطرح بإعادة التجميع رياضيات ثاني",u:P("20-g2-math-regroup-lesson.html"),ty:"تفاعلي",tm:1}],games:[]}}]},
  {id:"g3",st:"p",n:"الصف الثالث الابتدائي",c:"#2f8f3a",subjects:[{n:"لغتي",i:"read",items:{books:[{t:"كتاب لغتي التفاعلي - الفصل الأول (كامل)",u:"https://m3m87a-cmyk.github.io/books/1-lughati-grade3-term1-full.html",ty:"كتاب تفاعلي"}],sheets:[],videos:[],explain:[],inter:[],games:[]}}]},
